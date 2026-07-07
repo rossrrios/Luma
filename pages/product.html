@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Velvet Accent Chair - Premium quality, modern design furniture for your living room.">
+    <title>Velvet Accent Chair | LUMA</title>
+    
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/product.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+</head>
+<body>
+    <!-- Skip Navigation -->
+    <a href="#main-content" class="skip-nav">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="header" id="header" role="banner">
+        <div class="header-inner">
+            <a href="../index.html" class="logo" aria-label="LUMA Home">LUM<span>A</span></a>
+            
+            <nav class="nav-desktop" role="navigation" aria-label="Main navigation">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link active" aria-current="page">Shop</a>
+                <a href="collections.html" class="nav-link">Collections</a>
+                <a href="#" class="nav-link">About</a>
+                <a href="#" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="header-action" aria-label="Search products">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <button class="header-action" aria-label="My account">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+                <a href="cart.html" class="header-action" aria-label="Shopping cart">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount" aria-label="Items in cart">0</span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMobile">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Mobile Navigation -->
+    <nav class="nav-mobile" id="navMobile" role="navigation" aria-label="Mobile navigation">
+        <div class="nav-mobile-inner">
+            <a href="../index.html" class="nav-link">Home</a>
+            <a href="products.html" class="nav-link active">Shop</a>
+            <a href="collections.html" class="nav-link">Collections</a>
+            <a href="#" class="nav-link">About</a>
+            <a href="#" class="nav-link">Contact</a>
+        </div>
+    </nav>
+    
+    <main id="main-content">
+        <section class="product-section" aria-label="Product details">
+            <div class="container">
+                <div class="product-layout">
+                    <!-- Product Gallery -->
+                    <div class="product-gallery">
+                        <div class="product-main-image">
+                            <img src="../assets/images/mesita.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="product-thumbnails" role="listbox" aria-label="Product images">
+                            <button class="product-thumbnail active" role="option" aria-selected="true" aria-label="Image 1">
+                                <img src="../assets/images/mesita.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                            </button>
+                            <button class="product-thumbnail" role="option" aria-selected="false" aria-label="Image 2">
+                                <img src="../assets/images/mesita.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                            </button>
+                            <button class="product-thumbnail" role="option" aria-selected="false" aria-label="Image 3">
+                                <img src="../assets/images/mesita.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                            </button>
+                            <button class="product-thumbnail" role="option" aria-selected="false" aria-label="Image 4">
+                                <img src="../assets/images/mesita.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Info -->
+                    <div class="product-info">
+                        <div class="product-breadcrumb">
+                            <a href="../index.html">Home</a>
+                            <span>/</span>
+                            <a href="products.html">Shop</a>
+                            <span>/</span>
+                            <span>Living Room</span>
+                            <span>/</span>
+                            <span>Velvet Accent Chair</span>
+                        </div>
+                        
+                        <span class="product-category">Living Room</span>
+                        <h1 class="product-title">Velvet Accent Chair</h1>
+                        
+                        <div class="product-rating" role="img" aria-label="Rating: 4.0 out of 5 stars based on 128 reviews">
+                            <div class="product-stars" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg viewBox="0 0 24 24" style="fill: none; stroke: var(--color-gray-300);"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            </div>
+                            <span class="product-rating-text">(4.0) · 128 Reviews</span>
+                        </div>
+                        
+                        <div class="product-price">
+                            <span class="product-price-current">$599</span>
+                        </div>
+                        
+                        <p class="product-description">Elevate your living space with our Velvet Accent Chair. Crafted with premium velvet upholstery and solid wood construction, this chair combines timeless elegance with modern comfort. Perfect for creating a cozy reading nook or adding a touch of sophistication to any room.</p>
+                        
+                        <!-- Color Options -->
+                        <div class="product-options">
+                            <div class="option-group">
+                                <label class="option-label">Color: <span>Sage Green</span></label>
+                                <div class="color-options">
+                                    <button class="color-option active" style="background-color: #8fbc8f;" data-color="Sage Green" aria-label="Sage Green"></button>
+                                    <button class="color-option" style="background-color: #deb887;" data-color="Camel" aria-label="Camel"></button>
+                                    <button class="color-option" style="background-color: #708090;" data-color="Slate Grey" aria-label="Slate Grey"></button>
+                                    <button class="color-option" style="background-color: #4a4a4a;" data-color="Charcoal" aria-label="Charcoal"></button>
+                                </div>
+                            </div>
+                            
+                            <div class="option-group">
+                                <label class="option-label">Size: <span>Standard</span></label>
+                                <div class="size-options">
+                                    <button class="size-option" data-size="Small">Small</button>
+                                    <button class="size-option active" data-size="Standard">Standard</button>
+                                    <button class="size-option" data-size="Large">Large</button>
+                                </div>
+                            </div>
+                            
+                            <div class="option-group">
+                                <label class="option-label">Quantity</label>
+                                <div class="quantity-selector">
+                                    <button class="quantity-btn" id="quantityMinus">
+                                        <svg viewBox="0 0 24 24">
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        </svg>
+                                    </button>
+                                    <input type="number" class="quantity-input" id="quantityInput" value="1" min="1" max="10">
+                                    <button class="quantity-btn" id="quantityPlus">
+                                        <svg viewBox="0 0 24 24">
+                                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Actions -->
+                        <div class="product-actions">
+                            <button class="btn btn-primary btn-lg" id="addToCart">Add to Cart</button>
+                            <button class="btn-wishlist" id="wishlistBtn" aria-label="Add to wishlist">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        
+                        <!-- Product Meta -->
+                        <div class="product-meta">
+                            <div class="product-meta-item">
+                                <svg class="product-meta-icon" viewBox="0 0 24 24">
+                                    <rect x="1" y="3" width="15" height="13"></rect>
+                                    <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                                    <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                    <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                                </svg>
+                                <span class="product-meta-label">Free shipping on orders over $150</span>
+                            </div>
+                            <div class="product-meta-item">
+                                <svg class="product-meta-icon" viewBox="0 0 24 24">
+                                    <polyline points="23 4 23 10 17 10"></polyline>
+                                    <polyline points="1 20 1 14 7 14"></polyline>
+                                    <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+                                </svg>
+                                <span class="product-meta-label">30-day return policy</span>
+                            </div>
+                            <div class="product-meta-item">
+                                <svg class="product-meta-icon" viewBox="0 0 24 24">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                </svg>
+                                <span class="product-meta-label">2-year warranty included</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product Tabs -->
+                <div class="product-tabs">
+                    <div class="tabs-nav">
+                        <button class="tab-btn active" data-tab="description">Description</button>
+                        <button class="tab-btn" data-tab="specifications">Specifications</button>
+                        <button class="tab-btn" data-tab="reviews">Reviews (128)</button>
+                    </div>
+                    
+                    <div class="tab-content active" id="description">
+                        <h3>About This Product</h3>
+                        <p>The Velvet Accent Chair is designed to be the perfect addition to any modern living space. Its ergonomic design provides exceptional comfort while maintaining a sleek, contemporary aesthetic that complements various interior styles.</p>
+                        <p>Upholstered in premium velvet fabric, this chair offers a luxuriously soft touch that invites you to sit back and relax. The solid wood frame ensures durability and stability, while the carefully padded seat and back provide optimal support for extended periods of sitting.</p>
+                        
+                        <h3>Key Features</h3>
+                        <ul>
+                            <li>Premium velvet upholstery for a luxurious feel</li>
+                            <li>Solid wood frame construction for lasting durability</li>
+                            <li>High-density foam padding for superior comfort</li>
+                            <li>Non-marking floor protectors</li>
+                            <li>Easy assembly - tools included</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tab-content" id="specifications">
+                        <h3>Product Specifications</h3>
+                        <ul>
+                            <li><strong>Dimensions:</strong> 30"W x 32"D x 34"H</li>
+                            <li><strong>Seat Height:</strong> 18"</li>
+                            <li><strong>Seat Depth:</strong> 22"</li>
+                            <li><strong>Weight:</strong> 45 lbs</li>
+                            <li><strong>Frame Material:</strong> Solid Oak Wood</li>
+                            <li><strong>Upholstery:</strong> 100% Polyester Velvet</li>
+                            <li><strong>Cushion Fill:</strong> High-density Foam</li>
+                            <li><strong>Assembly:</strong> Required (30 minutes)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tab-content" id="reviews">
+                        <div class="reviews-summary">
+                            <div class="reviews-average">
+                                <div class="reviews-average-number">4.0</div>
+                                <div class="product-stars" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    <svg viewBox="0 0 24 24" style="fill: none; stroke: var(--color-gray-300);"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                </div>
+                                <div class="reviews-average-text">Based on 128 reviews</div>
+                            </div>
+                            <div class="reviews-bars">
+                                <div class="review-bar">
+                                    <span class="review-bar-label">5 stars</span>
+                                    <div class="review-bar-track">
+                                        <div class="review-bar-fill" style="width: 60%;"></div>
+                                    </div>
+                                    <span class="review-bar-count">77</span>
+                                </div>
+                                <div class="review-bar">
+                                    <span class="review-bar-label">4 stars</span>
+                                    <div class="review-bar-track">
+                                        <div class="review-bar-fill" style="width: 25%;"></div>
+                                    </div>
+                                    <span class="review-bar-count">32</span>
+                                </div>
+                                <div class="review-bar">
+                                    <span class="review-bar-label">3 stars</span>
+                                    <div class="review-bar-track">
+                                        <div class="review-bar-fill" style="width: 10%;"></div>
+                                    </div>
+                                    <span class="review-bar-count">13</span>
+                                </div>
+                                <div class="review-bar">
+                                    <span class="review-bar-label">2 stars</span>
+                                    <div class="review-bar-track">
+                                        <div class="review-bar-fill" style="width: 3%;"></div>
+                                    </div>
+                                    <span class="review-bar-count">4</span>
+                                </div>
+                                <div class="review-bar">
+                                    <span class="review-bar-label">1 star</span>
+                                    <div class="review-bar-track">
+                                        <div class="review-bar-fill" style="width: 2%;"></div>
+                                    </div>
+                                    <span class="review-bar-count">2</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div>
+                                    <div class="review-author">Sarah Mitchell</div>
+                                    <div class="product-stars" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    </div>
+                                </div>
+                                <span class="review-date">March 15, 2024</span>
+                            </div>
+                            <p class="review-text">Absolutely love this chair! The velvet fabric is so soft and luxurious. It was easy to assemble and looks stunning in my living room. The sage green color is exactly as pictured. Highly recommend!</p>
+                        </div>
+                        
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div>
+                                    <div class="review-author">James Anderson</div>
+                                    <div class="product-stars" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    </div>
+                                </div>
+                                <span class="review-date">March 8, 2024</span>
+                            </div>
+                            <p class="review-text">Great quality for the price. The chair is comfortable and sturdy. Delivery was fast and the packaging was excellent. Very happy with my purchase.</p>
+                        </div>
+                        
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div>
+                                    <div class="review-author">Emily Chen</div>
+                                    <div class="product-stars" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                        <svg viewBox="0 0 24 24" style="fill: none; stroke: var(--color-border);"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                    </div>
+                                </div>
+                                <span class="review-date">February 28, 2024</span>
+                            </div>
+                            <p class="review-text">Beautiful chair that looks much more expensive than it is. The only reason I'm giving 4 stars is that it took me a bit longer to assemble than expected. But the end result is worth it!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Related Products -->
+        <section class="related-products section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">You May Also Like</h2>
+                    <p class="section-subtitle">Products that pair perfectly with this item</p>
+                </div>
+                <div class="products-grid">
+                    <article class="product-card">
+                        <div class="product-card-image-wrapper">
+                            <a href="product.html" class="product-card-image">
+                                <img src="../assets/images/sofa.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                            </a>
+                            <div class="product-card-quick">
+                                <button class="btn btn-primary btn-sm" style="width: 100%;">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-card-info">
+                            <span class="product-card-category">Lighting</span>
+                            <h3 class="product-card-title">Minimalist Floor Lamp</h3>
+                            <div class="product-card-price">
+                                <span class="product-card-price-current">$349</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="product-card">
+                        <div class="product-card-image-wrapper">
+                            <a href="product.html" class="product-card-image">
+                                <img src="../assets/images/alfombra.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                            </a>
+                            <div class="product-card-quick">
+                                <button class="btn btn-primary btn-sm" style="width: 100%;">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-card-info">
+                            <span class="product-card-category">Living Room</span>
+                            <h3 class="product-card-title">Coffee Table</h3>
+                            <div class="product-card-price">
+                                <span class="product-card-price-current">$449</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="product-card">
+                        <div class="product-card-image-wrapper">
+                            <a href="product.html" class="product-card-image">
+                                <img src="../assets/images/combo.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                            </a>
+                            <div class="product-card-quick">
+                                <button class="btn btn-primary btn-sm" style="width: 100%;">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-card-info">
+                            <span class="product-card-category">Living Room</span>
+                            <h3 class="product-card-title">Linen Throw Pillow</h3>
+                            <div class="product-card-price">
+                                <span class="product-card-price-current">$79</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="product-card">
+                        <div class="product-card-image-wrapper">
+                            <a href="product.html" class="product-card-image">
+                                <img src="../assets/images/marco.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                            </a>
+                            <div class="product-card-quick">
+                                <button class="btn btn-primary btn-sm" style="width: 100%;">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-card-info">
+                            <span class="product-card-category">Dining</span>
+                            <h3 class="product-card-title">Ceramic Vase Set</h3>
+                            <div class="product-card-price">
+                                <span class="product-card-price-current">$129</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo" aria-label="LUMA Home">LUM<span>A</span></a>
+                    <p>Curated modern home decor for the contemporary lifestyle. Transform your space with our thoughtfully designed collections.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html">All Products</a></li>
+                        <li><a href="products.html">Living Room</a></li>
+                        <li><a href="products.html">Bedroom</a></li>
+                        <li><a href="products.html">Dining</a></li>
+                        <li><a href="products.html">Lighting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUMA. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+</body>
+</html>

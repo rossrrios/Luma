@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete your purchase - Secure checkout with LUMA.">
+    <title>Checkout | LUMA</title>
+    
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/checkout.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+</head>
+<body>
+    <!-- Skip Navigation -->
+    <a href="#main-content" class="skip-nav">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="header" id="header" role="banner">
+        <div class="header-inner">
+            <a href="../index.html" class="logo" aria-label="LUMA Home">LUM<span>A</span></a>
+            
+            <nav class="nav-desktop" role="navigation" aria-label="Main navigation">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link active" aria-current="page">Shop</a>
+                <a href="collections.html" class="nav-link">Collections</a>
+                <a href="#" class="nav-link">About</a>
+                <a href="#" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="header-action" aria-label="Search products">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <button class="header-action" aria-label="My account">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+                <a href="cart.html" class="header-action" aria-label="Shopping cart">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount" aria-label="Items in cart">0</span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMobile">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Mobile Navigation -->
+    <nav class="nav-mobile" id="navMobile" role="navigation" aria-label="Mobile navigation">
+        <div class="nav-mobile-inner">
+            <a href="../index.html" class="nav-link">Home</a>
+            <a href="products.html" class="nav-link active">Shop</a>
+            <a href="collections.html" class="nav-link">Collections</a>
+            <a href="#" class="nav-link">About</a>
+            <a href="#" class="nav-link">Contact</a>
+        </div>
+    </nav>
+    
+    <main id="main-content">
+        <section class="checkout-section" aria-label="Checkout">
+            <div class="container">
+                <!-- Checkout Header -->
+                <div class="checkout-header">
+                    <h1 class="checkout-title">Checkout</h1>
+                    <div class="checkout-steps">
+                        <div class="checkout-step active">
+                            <span class="checkout-step-number">1</span>
+                            <span>Information</span>
+                        </div>
+                        <div class="checkout-step-divider"></div>
+                        <div class="checkout-step">
+                            <span class="checkout-step-number">2</span>
+                            <span>Shipping</span>
+                        </div>
+                        <div class="checkout-step-divider"></div>
+                        <div class="checkout-step">
+                            <span class="checkout-step-number">3</span>
+                            <span>Payment</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="checkout-layout">
+                    <!-- Checkout Form -->
+                    <div class="checkout-form">
+                        <!-- Contact Information -->
+                        <div class="form-section">
+                            <h2 class="form-section-title">Contact Information</h2>
+                            <form id="checkoutForm">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label class="form-label" for="firstName">First Name <span>*</span></label>
+                                        <input type="text" class="form-input" id="firstName" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label" for="lastName">Last Name <span>*</span></label>
+                                        <input type="text" class="form-input" id="lastName" required>
+                                    </div>
+                                </div>
+                                <div class="form-row full">
+                                    <div class="form-group">
+                                        <label class="form-label" for="email">Email Address <span>*</span></label>
+                                        <input type="email" class="form-input" id="email" required>
+                                    </div>
+                                </div>
+                                <div class="form-row full">
+                                    <div class="form-group">
+                                        <label class="form-label" for="phone">Phone Number <span>*</span></label>
+                                        <input type="tel" class="form-input" id="phone" required>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                        
+                        <!-- Shipping Address -->
+                        <div class="form-section">
+                            <h2 class="form-section-title">Shipping Address</h2>
+                            <div class="form-row full">
+                                <div class="form-group">
+                                    <label class="form-label" for="address">Street Address <span>*</span></label>
+                                    <input type="text" class="form-input" id="address" required>
+                                </div>
+                            </div>
+                            <div class="form-row full">
+                                <div class="form-group">
+                                    <label class="form-label" for="address2">Apartment, suite, etc. (optional)</label>
+                                    <input type="text" class="form-input" id="address2">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="form-label" for="city">City <span>*</span></label>
+                                    <input type="text" class="form-input" id="city" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="state">State / Province <span>*</span></label>
+                                    <select class="form-select" id="state" required>
+                                        <option value="">Select state</option>
+                                        <option value="AL">Alabama</option>
+                                        <option value="AK">Alaska</option>
+                                        <option value="AZ">Arizona</option>
+                                        <option value="CA">California</option>
+                                        <option value="CO">Colorado</option>
+                                        <option value="CT">Connecticut</option>
+                                        <option value="FL">Florida</option>
+                                        <option value="GA">Georgia</option>
+                                        <option value="IL">Illinois</option>
+                                        <option value="NY">New York</option>
+                                        <option value="TX">Texas</option>
+                                        <option value="WA">Washington</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="form-label" for="zip">ZIP / Postal Code <span>*</span></label>
+                                    <input type="text" class="form-input" id="zip" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="country">Country <span>*</span></label>
+                                    <select class="form-select" id="country" required>
+                                        <option value="US">United States</option>
+                                        <option value="CA">Canada</option>
+                                        <option value="UK">United Kingdom</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Payment Method -->
+                        <div class="form-section">
+                            <h2 class="form-section-title">Payment Method</h2>
+                            
+                            <div class="payment-methods">
+                                <div class="payment-method selected" data-method="card">
+                                    <div class="payment-method-radio"></div>
+                                    <div class="payment-method-icon">CARD</div>
+                                    <div class="payment-method-info">
+                                        <div class="payment-method-title">Credit / Debit Card</div>
+                                        <div class="payment-method-desc">Visa, Mastercard, American Express</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="payment-method" data-method="paypal">
+                                    <div class="payment-method-radio"></div>
+                                    <div class="payment-method-icon">PP</div>
+                                    <div class="payment-method-info">
+                                        <div class="payment-method-title">PayPal</div>
+                                        <div class="payment-method-desc">Pay with your PayPal account</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="payment-method" data-method="apple">
+                                    <div class="payment-method-radio"></div>
+                                    <div class="payment-method-icon">PAY</div>
+                                    <div class="payment-method-info">
+                                        <div class="payment-method-title">Apple Pay</div>
+                                        <div class="payment-method-desc">Quick and secure payment</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="card-form" id="cardForm">
+                                <div class="card-icons">
+                                    <div class="card-icon">VISA</div>
+                                    <div class="card-icon">MC</div>
+                                    <div class="card-icon">AMEX</div>
+                                </div>
+                                <div class="form-row full">
+                                    <div class="form-group">
+                                        <label class="form-label" for="cardNumber">Card Number <span>*</span></label>
+                                        <input type="text" class="form-input" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label class="form-label" for="cardExpiry">Expiration Date <span>*</span></label>
+                                        <input type="text" class="form-input" id="cardExpiry" placeholder="MM / YY" maxlength="7">
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label" for="cardCvv">CVV <span>*</span></label>
+                                        <input type="text" class="form-input" id="cardCvv" placeholder="123" maxlength="4">
+                                    </div>
+                                </div>
+                                <div class="form-row full">
+                                    <div class="form-group">
+                                        <label class="form-label" for="cardName">Name on Card <span>*</span></label>
+                                        <input type="text" class="form-input" id="cardName">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Checkout Summary -->
+                    <div class="checkout-summary">
+                        <h2 class="summary-title">Order Summary</h2>
+                        
+                        <div class="summary-items" id="summaryItems">
+                            <div class="summary-item">
+                                    <div class="summary-item-image">
+                                        <img src="../assets/images/combo.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                                    </div>
+                                    <div class="summary-item-info">
+                                        <div class="summary-item-title">Velvet Accent Chair</div>
+                                    <div class="summary-item-options">Sage Green · Standard · Qty: 1</div>
+                                </div>
+                                <div class="summary-item-price">$599</div>
+                            </div>
+                            
+                            <div class="summary-item">
+                                    <div class="summary-item-image">
+                                        <img src="../assets/images/marco.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                                    </div>
+                                    <div class="summary-item-info">
+                                        <div class="summary-item-title">Minimalist Floor Lamp</div>
+                                    <div class="summary-item-options">Matte Black · Qty: 1</div>
+                                </div>
+                                <div class="summary-item-price">$349</div>
+                            </div>
+                        </div>
+                        
+                        <div class="summary-totals">
+                            <div class="summary-row">
+                                <span class="summary-row-label">Subtotal</span>
+                                <span class="summary-row-value">$948</span>
+                            </div>
+                            
+                            <div class="summary-row">
+                                <span class="summary-row-label">Shipping</span>
+                                <span class="summary-row-value">Free</span>
+                            </div>
+                            
+                            <div class="summary-row">
+                                <span class="summary-row-label">Tax</span>
+                                <span class="summary-row-value">$76</span>
+                            </div>
+                            
+                            <div class="summary-total">
+                                <span class="summary-row-label">Total</span>
+                                <span class="summary-row-value">$1,024</span>
+                            </div>
+                        </div>
+                        
+                        <div class="summary-shipping">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Free shipping on orders over $150</span>
+                        </div>
+                        
+                        <div class="summary-secure">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                            <span>Secure 256-bit SSL encryption</span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-accent btn-lg" id="placeOrder">Place Order</button>
+                        
+                        <p class="text-center mt-3" style="font-size: var(--text-xs); color: var(--color-gray-500);">
+                            By placing your order, you agree to our <a href="#" style="text-decoration: underline;">Terms of Service</a> and <a href="#" style="text-decoration: underline;">Privacy Policy</a>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Success Modal -->
+    <div class="success-modal" id="successModal">
+        <div class="success-modal-content">
+            <div class="success-icon">
+                <svg viewBox="0 0 24 24">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+            </div>
+            <h2>Order Confirmed!</h2>
+            <p>Thank you for your purchase. We'll send you an email with your order details and tracking information.</p>
+            <div class="success-order-number">
+                Order Number: <strong>#LUM-28491</strong>
+            </div>
+            <a href="../index.html" class="btn btn-primary btn-lg">Continue Shopping</a>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo" aria-label="LUMA Home">LUM<span>A</span></a>
+                    <p>Curated modern home decor for the contemporary lifestyle. Transform your space with our thoughtfully designed collections.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html">All Products</a></li>
+                        <li><a href="products.html">Living Room</a></li>
+                        <li><a href="products.html">Bedroom</a></li>
+                        <li><a href="products.html">Dining</a></li>
+                        <li><a href="products.html">Lighting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUMA. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+    <script src="../js/checkout.js"></script>
+</body>
+</html>

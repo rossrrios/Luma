@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LUMA - Curated modern home decor. Discover contemporary furniture and accessories designed to transform your living space.">
+    <title>LUMA | Modern Home Decor</title>
+    
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/home.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+</head>
+<body>
+    <!-- Skip Navigation -->
+    <a href="#main-content" class="skip-nav">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="header" id="header" role="banner">
+        <div class="header-inner">
+            <a href="index.html" class="logo" aria-label="LUMA Home">LUM<span>A</span></a>
+            
+            <nav class="nav-desktop" role="navigation" aria-label="Main navigation">
+                <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+                <a href="pages/products.html" class="nav-link">Shop</a>
+                <a href="pages/collections.html" class="nav-link">Collections</a>
+                <a href="#" class="nav-link">About</a>
+                <a href="#" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="header-action" aria-label="Search products">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <button class="header-action" aria-label="My account">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+                <a href="pages/cart.html" class="header-action" aria-label="Shopping cart">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount" aria-label="Items in cart">0</span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMobile">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Mobile Navigation -->
+    <nav class="nav-mobile" id="navMobile" role="navigation" aria-label="Mobile navigation">
+        <div class="nav-mobile-inner">
+            <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+            <a href="pages/products.html" class="nav-link">Shop</a>
+            <a href="pages/collections.html" class="nav-link">Collections</a>
+            <a href="#" class="nav-link">About</a>
+            <a href="#" class="nav-link">Contact</a>
+        </div>
+    </nav>
+    
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <h1 class="hero-title" id="hero-title">
+                            Design Your
+                            <strong>Dream Space</strong>
+                        </h1>
+                        <p class="hero-description">Discover curated collections of contemporary furniture and home accessories designed to transform your living space into a sanctuary of style and comfort.</p>
+                        <div class="hero-actions">
+                            <a href="pages/products.html" class="btn btn-primary btn-lg">Shop Collection</a>
+                            <a href="#featured" class="btn btn-secondary btn-lg">Explore Now</a>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="hero-stat">
+                                <div class="hero-stat-value">2,400+</div>
+                                <div class="hero-stat-label">Products</div>
+                            </div>
+                            <div class="hero-stat">
+                                <div class="hero-stat-value">98%</div>
+                                <div class="hero-stat-label">Satisfaction</div>
+                            </div>
+                            <div class="hero-stat">
+                                <div class="hero-stat-value">50+</div>
+                                <div class="hero-stat-label">Designers</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="hero-image-main">
+                            <img src="assets/images/sofa.jpg" alt="Modern living room with contemporary furniture" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="hero-float hero-float-1">
+                            <div class="hero-float-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                            </div>
+                            <div>
+                                <div class="hero-float-text">Free Shipping</div>
+                                <div class="hero-float-subtext">On orders over $150</div>
+                            </div>
+                        </div>
+                        <div class="hero-float hero-float-2">
+                            <div class="hero-float-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            </div>
+                            <div>
+                                <div class="hero-float-text">4.9 Rating</div>
+                                <div class="hero-float-subtext">12,000+ reviews</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        
+        <!-- Featured Categories -->
+        <section class="categories section" aria-labelledby="categories-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Collections</span>
+                    <h2 class="section-title" id="categories-title">Browse by Category</h2>
+                    <p class="section-subtitle">Find the perfect pieces for every room in your home</p>
+                </div>
+                <div class="categories-grid">
+                    <a href="pages/products.html" class="category-card" aria-label="Shop Living Room furniture - 124 products">
+                        <div class="category-card-image" role="img" aria-label="Living room collection">
+                            <img src="assets/images/cama.jpg" alt="Living room collection" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="category-card-overlay">
+                            <h3 class="category-card-title">Living Room</h3>
+                            <span class="category-card-count">124 Products</span>
+                        </div>
+                        <div class="category-card-arrow">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                        </div>
+                    </a>
+                    <a href="pages/products.html" class="category-card" aria-label="Shop Bedroom furniture - 98 products">
+                        <div class="category-card-image" role="img" aria-label="Bedroom collection">
+                            <img src="assets/images/combo.jpg" alt="Bedroom collection" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="category-card-overlay">
+                            <h3 class="category-card-title">Bedroom</h3>
+                            <span class="category-card-count">98 Products</span>
+                        </div>
+                        <div class="category-card-arrow">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                        </div>
+                    </a>
+                    <a href="pages/products.html" class="category-card" aria-label="Shop Dining furniture - 76 products">
+                        <div class="category-card-image" role="img" aria-label="Dining collection">
+                            <img src="assets/images/mesita.jpg" alt="Dining collection" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="category-card-overlay">
+                            <h3 class="category-card-title">Dining</h3>
+                            <span class="category-card-count">76 Products</span>
+                        </div>
+                        <div class="category-card-arrow">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                        </div>
+                    </a>
+                    <a href="pages/products.html" class="category-card" aria-label="Shop Lighting - 89 products">
+                        <div class="category-card-image" role="img" aria-label="Lighting collection">
+                            <img src="assets/images/marco.jpg" alt="Lighting collection" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="category-card-overlay">
+                            <h3 class="category-card-title">Lighting</h3>
+                            <span class="category-card-count">89 Products</span>
+                        </div>
+                        <div class="category-card-arrow">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Featured Products -->
+        <section class="featured section" id="featured" aria-labelledby="featured-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Featured</span>
+                    <h2 class="section-title" id="featured-title">Our Bestsellers</h2>
+                    <p class="section-subtitle">Handpicked selections from our latest collections</p>
+                </div>
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <article class="product-card">
+                        <div class="product-card-image-wrapper">
+                            <a href="pages/product.html" class="product-card-image" aria-label="Velvet Accent Chair - $599">
+                                <img src="assets/images/sofa.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                            </a>
+                            <span class="product-card-badge">New</span>
+                            <div class="product-card-quick">
+                                <span class="btn btn-primary btn-sm" style="width: 100%; pointer-events: none;">Quick View</span>
+                            </div>
+                        </div>
+                        <div class="product-card-info">
+                            <span class="product-card-category">Living Room</span>
+                            <h3 class="product-card-title"><a href="pages/product.html">Velvet Accent Chair</a></h3>
+                            <div class="product-card-price">
+                                <span class="product-card-price-current">$599</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Product 2 -->
+                    <article class="product-card">
+                        <div class="product-card-image-wrapper">
+                            <a href="pages/product.html" class="product-card-image" aria-label="Minimalist Floor Lamp - $349">
+                                <img src="assets/images/alfombra.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                            </a>
+                            <div class="product-card-quick">
+                                <span class="btn btn-primary btn-sm" style="width: 100%; pointer-events: none;">Quick View</span>
+                            </div>
+                        </div>
+                        <div class="product-card-info">
+                            <span class="product-card-category">Lighting</span>
+                            <h3 class="product-card-title"><a href="pages/product.html">Minimalist Floor Lamp</a></h3>
+                            <div class="product-card-price">
+                                <span class="product-card-price-current">$349</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Product 3 -->
+                    <article class="product-card">
+                        <div class="product-card-image-wrapper">
+                            <a href="pages/product.html" class="product-card-image" aria-label="Oak Nightstand - $249, originally $312">
+                                <img src="assets/images/combo.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                            </a>
+                            <span class="product-card-badge">-20%</span>
+                            <div class="product-card-quick">
+                                <span class="btn btn-primary btn-sm" style="width: 100%; pointer-events: none;">Quick View</span>
+                            </div>
+                        </div>
+                        <div class="product-card-info">
+                            <span class="product-card-category">Bedroom</span>
+                            <h3 class="product-card-title"><a href="pages/product.html">Oak Nightstand</a></h3>
+                            <div class="product-card-price">
+                                <span class="product-card-price-current">$249</span>
+                                <span class="product-card-price-original">$312</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Product 4 -->
+                    <article class="product-card">
+                        <div class="product-card-image-wrapper">
+                            <a href="pages/product.html" class="product-card-image" aria-label="Ceramic Vase Set - $129">
+                                <img src="assets/images/mesita.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                            </a>
+                            <div class="product-card-quick">
+                                <span class="btn btn-primary btn-sm" style="width: 100%; pointer-events: none;">Quick View</span>
+                            </div>
+                        </div>
+                        <div class="product-card-info">
+                            <span class="product-card-category">Dining</span>
+                            <h3 class="product-card-title"><a href="pages/product.html">Ceramic Vase Set</a></h3>
+                            <div class="product-card-price">
+                                <span class="product-card-price-current">$129</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="text-center mt-5">
+                    <a href="pages/products.html" class="btn btn-secondary btn-lg">View All Products</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Section -->
+        <section class="about section" aria-labelledby="about-title">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image">
+                        <img src="assets/images/alfombra.jpg" alt="LUMA showroom with modern furniture" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="about-content">
+                        <span class="section-label">About LUMA</span>
+                        <h2 class="section-title" id="about-title">Crafted with Purpose</h2>
+                        <p class="about-description">At LUMA, we believe that great design has the power to transform how you live. Each piece in our collection is carefully curated to bring beauty, functionality, and comfort to your home.</p>
+                        <div class="about-features">
+                            <div class="about-feature">
+                                <div class="about-feature-icon">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                    </svg>
+                                </div>
+                                <div class="about-feature-text">
+                                    <h4>Quality Assured</h4>
+                                    <p>Premium materials and craftsmanship</p>
+                                </div>
+                            </div>
+                            <div class="about-feature">
+                                <div class="about-feature-icon">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <rect x="1" y="3" width="15" height="13"></rect>
+                                        <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                                        <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                        <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                                    </svg>
+                                </div>
+                                <div class="about-feature-text">
+                                    <h4>Free Shipping</h4>
+                                    <p>On orders over $150</p>
+                                </div>
+                            </div>
+                            <div class="about-feature">
+                                <div class="about-feature-icon">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <polyline points="23 4 23 10 17 10"></polyline>
+                                        <polyline points="1 20 1 14 7 14"></polyline>
+                                        <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+                                    </svg>
+                                </div>
+                                <div class="about-feature-text">
+                                    <h4>Easy Returns</h4>
+                                    <p>30-day return policy</p>
+                                </div>
+                            </div>
+                            <div class="about-feature">
+                                <div class="about-feature-icon">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                    </svg>
+                                </div>
+                                <div class="about-feature-text">
+                                    <h4>24/7 Support</h4>
+                                    <p>Dedicated customer care</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-primary">Learn More About Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Newsletter -->
+        <section class="newsletter section" aria-labelledby="newsletter-title">
+            <div class="container">
+                <div class="newsletter-inner">
+                    <span class="section-label">Newsletter</span>
+                    <h2 class="section-title" id="newsletter-title">Stay Inspired</h2>
+                    <p class="section-subtitle">Subscribe to our newsletter for the latest in home decor trends, new arrivals, and exclusive offers.</p>
+                    <form class="newsletter-form" id="newsletterForm" aria-label="Newsletter signup">
+                        <label for="newsletter-email" class="sr-only">Email address</label>
+                        <input type="email" class="newsletter-input" id="newsletter-email" placeholder="Enter your email address" required autocomplete="email">
+                        <button type="submit" class="newsletter-btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" aria-label="LUMA Home">LUM<span>A</span></a>
+                    <p>Curated modern home decor for the contemporary lifestyle. Transform your space with our thoughtfully designed collections.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="pages/products.html">All Products</a></li>
+                        <li><a href="pages/products.html">Living Room</a></li>
+                        <li><a href="pages/products.html">Bedroom</a></li>
+                        <li><a href="pages/products.html">Dining</a></li>
+                        <li><a href="pages/products.html">Lighting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUMA. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

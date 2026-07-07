@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shop our curated collection of modern home decor. Find furniture, lighting, and accessories for every room.">
+    <title>Shop All | LUMA</title>
+    
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/products.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+</head>
+<body>
+    <!-- Skip Navigation -->
+    <a href="#main-content" class="skip-nav">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="header" id="header" role="banner">
+        <div class="header-inner">
+            <a href="../index.html" class="logo" aria-label="LUMA Home">LUM<span>A</span></a>
+            
+            <nav class="nav-desktop" role="navigation" aria-label="Main navigation">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link active" aria-current="page">Shop</a>
+                <a href="collections.html" class="nav-link">Collections</a>
+                <a href="#" class="nav-link">About</a>
+                <a href="#" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="header-action" aria-label="Search products">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <button class="header-action" aria-label="My account">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+                <a href="cart.html" class="header-action" aria-label="Shopping cart">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount" aria-label="Items in cart">0</span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMobile">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Mobile Navigation -->
+    <nav class="nav-mobile" id="navMobile" role="navigation" aria-label="Mobile navigation">
+        <div class="nav-mobile-inner">
+            <a href="../index.html" class="nav-link">Home</a>
+            <a href="products.html" class="nav-link active" aria-current="page">Shop</a>
+            <a href="collections.html" class="nav-link">Collections</a>
+            <a href="#" class="nav-link">About</a>
+            <a href="#" class="nav-link">Contact</a>
+        </div>
+    </nav>
+    
+    <main id="main-content">
+        <!-- Page Header -->
+        <div class="page-header">
+            <div class="container">
+                <h1 class="page-title">All Products</h1>
+                <div class="page-breadcrumb" aria-label="Breadcrumb">
+                    <a href="../index.html">Home</a>
+                    <span aria-hidden="true">/</span>
+                    <span aria-current="page">Shop</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Products Section -->
+        <section class="products-section" aria-label="Product listing">
+            <div class="container">
+                <div class="products-layout">
+                    <!-- Filters Sidebar -->
+                    <aside class="filters-sidebar" aria-label="Product filters">
+                        <div class="filters-header">
+                            <h2 class="filters-title">Filters</h2>
+                            <button class="filters-clear" aria-label="Clear all filters">Clear All</button>
+                        </div>
+                        
+                        <!-- Category Filter -->
+                        <div class="filter-group">
+                            <h3 class="filter-group-title">Category</h3>
+                            <div class="filter-options" role="radiogroup" aria-label="Category filter">
+                                <label class="filter-option active" role="radio" aria-checked="true" tabindex="0">
+                                    <span class="filter-checkbox" aria-hidden="true"></span>
+                                    <span class="filter-label">All Products</span>
+                                    <span class="filter-count">(387)</span>
+                                </label>
+                                <label class="filter-option" role="radio" aria-checked="false" tabindex="0">
+                                    <span class="filter-checkbox" aria-hidden="true"></span>
+                                    <span class="filter-label">Living Room</span>
+                                    <span class="filter-count">(124)</span>
+                                </label>
+                                <label class="filter-option" role="radio" aria-checked="false" tabindex="0">
+                                    <span class="filter-checkbox" aria-hidden="true"></span>
+                                    <span class="filter-label">Bedroom</span>
+                                    <span class="filter-count">(98)</span>
+                                </label>
+                                <label class="filter-option" role="radio" aria-checked="false" tabindex="0">
+                                    <span class="filter-checkbox" aria-hidden="true"></span>
+                                    <span class="filter-label">Dining</span>
+                                    <span class="filter-count">(76)</span>
+                                </label>
+                                <label class="filter-option" role="radio" aria-checked="false" tabindex="0">
+                                    <span class="filter-checkbox" aria-hidden="true"></span>
+                                    <span class="filter-label">Lighting</span>
+                                    <span class="filter-count">(89)</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- Price Filter -->
+                        <div class="filter-group">
+                            <h3 class="filter-group-title">Price Range</h3>
+                            <div class="price-range">
+                                <div class="price-inputs">
+                                    <input type="text" class="price-input" placeholder="Min" value="$0" aria-label="Minimum price">
+                                    <input type="text" class="price-input" placeholder="Max" value="$1000" aria-label="Maximum price">
+                                </div>
+                                <div class="price-slider" role="slider" aria-label="Price range" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="1000">
+                                    <div class="price-slider-fill" style="width: 100%; left: 0;"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Material Filter -->
+                        <div class="filter-group">
+                            <h3 class="filter-group-title">Material</h3>
+                            <div class="filter-options" role="radiogroup" aria-label="Material filter">
+                                <label class="filter-option" role="radio" aria-checked="false" tabindex="0">
+                                    <span class="filter-checkbox" aria-hidden="true"></span>
+                                    <span class="filter-label">Wood</span>
+                                    <span class="filter-count">(156)</span>
+                                </label>
+                                <label class="filter-option" role="radio" aria-checked="false" tabindex="0">
+                                    <span class="filter-checkbox" aria-hidden="true"></span>
+                                    <span class="filter-label">Metal</span>
+                                    <span class="filter-count">(89)</span>
+                                </label>
+                                <label class="filter-option" role="radio" aria-checked="false" tabindex="0">
+                                    <span class="filter-checkbox" aria-hidden="true"></span>
+                                    <span class="filter-label">Fabric</span>
+                                    <span class="filter-count">(124)</span>
+                                </label>
+                                <label class="filter-option" role="radio" aria-checked="false" tabindex="0">
+                                    <span class="filter-checkbox" aria-hidden="true"></span>
+                                    <span class="filter-label">Glass</span>
+                                    <span class="filter-count">(45)</span>
+                                </label>
+                                <label class="filter-option" role="radio" aria-checked="false" tabindex="0">
+                                    <span class="filter-checkbox" aria-hidden="true"></span>
+                                    <span class="filter-label">Ceramic</span>
+                                    <span class="filter-count">(67)</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- Color Filter -->
+                        <div class="filter-group">
+                            <h3 class="filter-group-title">Color</h3>
+                            <div class="filter-options" role="radiogroup" aria-label="Color filter">
+                                <label class="filter-option" role="radio" aria-checked="false" tabindex="0">
+                                    <span class="filter-checkbox" aria-hidden="true"></span>
+                                    <span class="filter-label">Neutral</span>
+                                    <span class="filter-count">(189)</span>
+                                </label>
+                                <label class="filter-option" role="radio" aria-checked="false" tabindex="0">
+                                    <span class="filter-checkbox" aria-hidden="true"></span>
+                                    <span class="filter-label">Earth Tones</span>
+                                    <span class="filter-count">(98)</span>
+                                </label>
+                                <label class="filter-option" role="radio" aria-checked="false" tabindex="0">
+                                    <span class="filter-checkbox" aria-hidden="true"></span>
+                                    <span class="filter-label">Black & White</span>
+                                    <span class="filter-count">(76)</span>
+                                </label>
+                                <label class="filter-option" role="radio" aria-checked="false" tabindex="0">
+                                    <span class="filter-checkbox" aria-hidden="true"></span>
+                                    <span class="filter-label">Pastels</span>
+                                    <span class="filter-count">(54)</span>
+                                </label>
+                            </div>
+                        </div>
+                    </aside>
+                    
+                    <!-- Products Content -->
+                    <div class="products-content">
+                        <div class="products-toolbar">
+                            <div class="products-toolbar-left">
+                                <button class="filters-toggle" id="filtersToggle" aria-label="Open filters" aria-expanded="false" aria-controls="filtersDrawer">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <line x1="4" y1="21" x2="4" y2="14"></line>
+                                        <line x1="4" y1="10" x2="4" y2="3"></line>
+                                        <line x1="12" y1="21" x2="12" y2="12"></line>
+                                        <line x1="12" y1="8" x2="12" y2="3"></line>
+                                        <line x1="20" y1="21" x2="20" y2="16"></line>
+                                        <line x1="20" y1="12" x2="20" y2="3"></line>
+                                        <line x1="1" y1="14" x2="7" y2="14"></line>
+                                        <line x1="9" y1="8" x2="15" y2="8"></line>
+                                        <line x1="17" y1="16" x2="23" y2="16"></line>
+                                    </svg>
+                                    Filters
+                                </button>
+                                <span class="products-count" aria-live="polite">Showing 1-12 of 387 products</span>
+                            </div>
+                            <div class="products-toolbar-right">
+                                <div class="products-sort">
+                                    <span class="sort-label">Sort by:</span>
+                                    <select class="sort-select" id="sortSelect" aria-label="Sort products">
+                                        <option value="featured">Featured</option>
+                                        <option value="newest">Newest</option>
+                                        <option value="price-low">Price: Low to High</option>
+                                        <option value="price-high">Price: High to Low</option>
+                                        <option value="bestselling">Best Selling</option>
+                                    </select>
+                                </div>
+                                <div class="products-view" role="group" aria-label="View options">
+                                    <button class="view-btn active" data-view="grid" aria-label="Grid view" aria-pressed="true">
+                                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                                            <rect x="3" y="3" width="7" height="7"></rect>
+                                            <rect x="14" y="3" width="7" height="7"></rect>
+                                            <rect x="14" y="14" width="7" height="7"></rect>
+                                            <rect x="3" y="14" width="7" height="7"></rect>
+                                        </svg>
+                                    </button>
+                                    <button class="view-btn" data-view="list" aria-label="List view" aria-pressed="false">
+                                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                                            <line x1="8" y1="6" x2="21" y2="6"></line>
+                                            <line x1="8" y1="12" x2="21" y2="12"></line>
+                                            <line x1="8" y1="18" x2="21" y2="18"></line>
+                                            <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                                            <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                                            <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="products-grid" id="productsGrid" role="list" aria-label="Products">
+                            <!-- Product 1 -->
+                            <article class="product-card" role="listitem">
+                                <div class="product-card-image-wrapper">
+                                    <a href="product.html" class="product-card-image" aria-label="Velvet Accent Chair - $599">
+                                        <img src="../assets/images/sofa.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                                    </a>
+                                    <span class="product-card-badge">New</span>
+                                    <div class="product-card-quick">
+                                        <span class="btn btn-primary btn-sm" style="width: 100%; pointer-events: none;">Quick View</span>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <span class="product-card-category">Living Room</span>
+                                    <h3 class="product-card-title"><a href="product.html">Velvet Accent Chair</a></h3>
+                                    <div class="product-card-price">
+                                        <span class="product-card-price-current">$599</span>
+                                    </div>
+                                </div>
+                            </article>
+                            
+                            <!-- Product 2 -->
+                            <article class="product-card" role="listitem">
+                                <div class="product-card-image-wrapper">
+                                    <a href="product.html" class="product-card-image" aria-label="Minimalist Floor Lamp - $349">
+                                        <img src="../assets/images/alfombra.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                                    </a>
+                                    <div class="product-card-quick">
+                                        <span class="btn btn-primary btn-sm" style="width: 100%; pointer-events: none;">Quick View</span>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <span class="product-card-category">Lighting</span>
+                                    <h3 class="product-card-title"><a href="product.html">Minimalist Floor Lamp</a></h3>
+                                    <div class="product-card-price">
+                                        <span class="product-card-price-current">$349</span>
+                                    </div>
+                                </div>
+                            </article>
+                            
+                            <!-- Product 3 -->
+                            <article class="product-card" role="listitem">
+                                <div class="product-card-image-wrapper">
+                                    <a href="product.html" class="product-card-image" aria-label="Oak Nightstand - $249, originally $312">
+                                        <img src="../assets/images/marco.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                                    </a>
+                                    <span class="product-card-badge">-20%</span>
+                                    <div class="product-card-quick">
+                                        <span class="btn btn-primary btn-sm" style="width: 100%; pointer-events: none;">Quick View</span>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <span class="product-card-category">Bedroom</span>
+                                    <h3 class="product-card-title"><a href="product.html">Oak Nightstand</a></h3>
+                                    <div class="product-card-price">
+                                        <span class="product-card-price-current">$249</span>
+                                        <span class="product-card-price-original">$312</span>
+                                    </div>
+                                </div>
+                            </article>
+                            
+                            <!-- Product 4 -->
+                            <article class="product-card" role="listitem">
+                                <div class="product-card-image-wrapper">
+                                    <a href="product.html" class="product-card-image" aria-label="Ceramic Vase Set - $129">
+                                        <img src="../assets/images/mesita.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                                    </a>
+                                    <div class="product-card-quick">
+                                        <span class="btn btn-primary btn-sm" style="width: 100%; pointer-events: none;">Quick View</span>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <span class="product-card-category">Dining</span>
+                                    <h3 class="product-card-title"><a href="product.html">Ceramic Vase Set</a></h3>
+                                    <div class="product-card-price">
+                                        <span class="product-card-price-current">$129</span>
+                                    </div>
+                                </div>
+                            </article>
+                            
+                            <!-- Product 5 -->
+                            <article class="product-card" role="listitem">
+                                <div class="product-card-image-wrapper">
+                                    <a href="product.html" class="product-card-image" aria-label="Linen Throw Pillow - $79">
+                                        <img src="../assets/images/cama.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                                    </a>
+                                    <div class="product-card-quick">
+                                        <span class="btn btn-primary btn-sm" style="width: 100%; pointer-events: none;">Quick View</span>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <span class="product-card-category">Living Room</span>
+                                    <h3 class="product-card-title"><a href="product.html">Linen Throw Pillow</a></h3>
+                                    <div class="product-card-price">
+                                        <span class="product-card-price-current">$79</span>
+                                    </div>
+                                </div>
+                            </article>
+                            
+                            <!-- Product 6 -->
+                            <article class="product-card" role="listitem">
+                                <div class="product-card-image-wrapper">
+                                    <a href="product.html" class="product-card-image" aria-label="Duvet Cover Set - $189">
+                                        <img src="../assets/images/combo.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                                    </a>
+                                    <span class="product-card-badge">New</span>
+                                    <div class="product-card-quick">
+                                        <span class="btn btn-primary btn-sm" style="width: 100%; pointer-events: none;">Quick View</span>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <span class="product-card-category">Bedroom</span>
+                                    <h3 class="product-card-title"><a href="product.html">Duvet Cover Set</a></h3>
+                                    <div class="product-card-price">
+                                        <span class="product-card-price-current">$189</span>
+                                    </div>
+                                </div>
+                            </article>
+                            
+                            <!-- Product 7 -->
+                            <article class="product-card" role="listitem">
+                                <div class="product-card-image-wrapper">
+                                    <a href="product.html" class="product-card-image" aria-label="Pendant Light - $279">
+                                        <img src="../assets/images/sofa.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                                    </a>
+                                    <div class="product-card-quick">
+                                        <span class="btn btn-primary btn-sm" style="width: 100%; pointer-events: none;">Quick View</span>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <span class="product-card-category">Lighting</span>
+                                    <h3 class="product-card-title"><a href="product.html">Pendant Light</a></h3>
+                                    <div class="product-card-price">
+                                        <span class="product-card-price-current">$279</span>
+                                    </div>
+                                </div>
+                            </article>
+                            
+                            <!-- Product 8 -->
+                            <article class="product-card" role="listitem">
+                                <div class="product-card-image-wrapper">
+                                    <a href="product.html" class="product-card-image" aria-label="Dining Table - $849, originally $999">
+                                        <img src="../assets/images/alfombra.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                                    </a>
+                                    <span class="product-card-badge">-15%</span>
+                                    <div class="product-card-quick">
+                                        <span class="btn btn-primary btn-sm" style="width: 100%; pointer-events: none;">Quick View</span>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <span class="product-card-category">Dining</span>
+                                    <h3 class="product-card-title"><a href="product.html">Dining Table</a></h3>
+                                    <div class="product-card-price">
+                                        <span class="product-card-price-current">$849</span>
+                                        <span class="product-card-price-original">$999</span>
+                                    </div>
+                                </div>
+                            </article>
+                            
+                            <!-- Product 9 -->
+                            <article class="product-card" role="listitem">
+                                <div class="product-card-image-wrapper">
+                                    <a href="product.html" class="product-card-image" aria-label="Coffee Table - $449">
+                                        <img src="../assets/images/marco.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                                    </a>
+                                    <div class="product-card-quick">
+                                        <span class="btn btn-primary btn-sm" style="width: 100%; pointer-events: none;">Quick View</span>
+                                    </div>
+                                </div>
+                                <div class="product-card-info">
+                                    <span class="product-card-category">Living Room</span>
+                                    <h3 class="product-card-title"><a href="product.html">Coffee Table</a></h3>
+                                    <div class="product-card-price">
+                                        <span class="product-card-price-current">$449</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        
+                        <!-- Pagination -->
+                        <nav class="pagination" aria-label="Product pagination">
+                            <button class="pagination-btn" aria-label="Previous page">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="15 18 9 12 15 6"></polyline>
+                                </svg>
+                            </button>
+                            <button class="pagination-btn active" aria-current="page" aria-label="Page 1">1</button>
+                            <button class="pagination-btn" aria-label="Page 2">2</button>
+                            <button class="pagination-btn" aria-label="Page 3">3</button>
+                            <span class="pagination-btn" aria-hidden="true" style="border: none; cursor: default;">...</span>
+                            <button class="pagination-btn" aria-label="Page 32">32</button>
+                            <button class="pagination-btn" aria-label="Next page">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="9 18 15 12 9 6"></polyline>
+                                </svg>
+                            </button>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Mobile Filters Overlay -->
+    <div class="filters-overlay" id="filtersOverlay" aria-hidden="true"></div>
+    <div class="filters-drawer" id="filtersDrawer" role="dialog" aria-label="Filters" aria-modal="true">
+        <button class="filters-close" id="filtersClose" aria-label="Close filters">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <!-- Filters content will be cloned via JavaScript -->
+    </div>
+    
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo" aria-label="LUMA Home">LUM<span>A</span></a>
+                    <p>Curated modern home decor for the contemporary lifestyle. Transform your space with our thoughtfully designed collections.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html">All Products</a></li>
+                        <li><a href="products.html">Living Room</a></li>
+                        <li><a href="products.html">Bedroom</a></li>
+                        <li><a href="products.html">Dining</a></li>
+                        <li><a href="products.html">Lighting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUMA. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+    <script src="../js/products.js"></script>
+</body>
+</html>

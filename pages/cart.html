@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your shopping cart - Review your items and proceed to checkout.">
+    <title>Shopping Cart | LUMA</title>
+    
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/cart.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+</head>
+<body>
+    <!-- Skip Navigation -->
+    <a href="#main-content" class="skip-nav">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="header" id="header" role="banner">
+        <div class="header-inner">
+            <a href="../index.html" class="logo" aria-label="LUMA Home">LUM<span>A</span></a>
+            
+            <nav class="nav-desktop" role="navigation" aria-label="Main navigation">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link active" aria-current="page">Shop</a>
+                <a href="collections.html" class="nav-link">Collections</a>
+                <a href="#" class="nav-link">About</a>
+                <a href="#" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="header-action" aria-label="Search">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <button class="header-action" aria-label="Account">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+                <a href="cart.html" class="header-action" aria-label="Shopping cart">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMobile">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Mobile Navigation -->
+    <nav class="nav-mobile" id="navMobile" role="navigation" aria-label="Mobile navigation">
+        <div class="nav-mobile-inner">
+            <a href="../index.html" class="nav-link">Home</a>
+            <a href="products.html" class="nav-link active">Shop</a>
+            <a href="collections.html" class="nav-link">Collections</a>
+            <a href="#" class="nav-link">About</a>
+            <a href="#" class="nav-link">Contact</a>
+        </div>
+    </nav>
+    
+    <main id="main-content">
+        <section class="cart-section" aria-label="Shopping cart">
+            <div class="container">
+                <div class="cart-layout">
+                    <!-- Cart Items -->
+                    <div class="cart-content">
+                        <div class="cart-header">
+                            <h1 class="cart-title">Shopping Cart</h1>
+                            <span class="cart-count-text">2 items</span>
+                        </div>
+                        
+                        <div class="cart-items" id="cartItems">
+                            <!-- Cart Item 1 -->
+                            <article class="cart-item" data-id="1">
+                                <a href="product.html" class="cart-item-image">
+                                    <img src="../assets/images/sofa.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                                </a>
+                                <div class="cart-item-details">
+                                    <span class="cart-item-category">Living Room</span>
+                                    <h3 class="cart-item-title">Velvet Accent Chair</h3>
+                                    <div class="cart-item-options">
+                                        <span class="cart-item-option">Color: Sage Green</span>
+                                        <span class="cart-item-option">Size: Standard</span>
+                                    </div>
+                                    <div class="cart-item-actions">
+                                        <div class="cart-item-quantity">
+                                            <button class="quantity-btn minus" aria-label="Decrease quantity">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+                                            </button>
+                                            <input type="number" class="quantity-input" value="1" min="1" max="10" aria-label="Quantity">
+                                            <button class="quantity-btn plus" aria-label="Increase quantity">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+                                            </button>
+                                        </div>
+                                        <button class="cart-item-remove">Remove</button>
+                                    </div>
+                                </div>
+                                <div class="cart-item-price">
+                                    <div class="cart-item-current">$599</div>
+                                </div>
+                            </article>
+                            
+                            <!-- Cart Item 2 -->
+                            <article class="cart-item" data-id="2">
+                                <a href="product.html" class="cart-item-image">
+                                    <img src="../assets/images/alfombra.jpg" alt="Product image" style="width: 100%; height: 100%; object-fit: cover;">
+                                </a>
+                                <div class="cart-item-details">
+                                    <span class="cart-item-category">Lighting</span>
+                                    <h3 class="cart-item-title">Minimalist Floor Lamp</h3>
+                                    <div class="cart-item-options">
+                                        <span class="cart-item-option">Color: Matte Black</span>
+                                    </div>
+                                    <div class="cart-item-actions">
+                                        <div class="cart-item-quantity">
+                                            <button class="quantity-btn minus" aria-label="Decrease quantity">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+                                            </button>
+                                            <input type="number" class="quantity-input" value="1" min="1" max="10" aria-label="Quantity">
+                                            <button class="quantity-btn plus" aria-label="Increase quantity">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+                                            </button>
+                                        </div>
+                                        <button class="cart-item-remove">Remove</button>
+                                    </div>
+                                </div>
+                                <div class="cart-item-price">
+                                    <div class="cart-item-current">$349</div>
+                                </div>
+                            </article>
+                        </div>
+                        
+                        <div class="cart-empty" id="cartEmpty" style="display: none;">
+                            <svg class="cart-empty-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                                <line x1="3" y1="6" x2="21" y2="6"></line>
+                                <path d="M16 10a4 4 0 0 1-8 0"></path>
+                            </svg>
+                            <h2>Your cart is empty</h2>
+                            <p>Looks like you haven't added any items to your cart yet.</p>
+                            <a href="products.html" class="btn btn-primary btn-lg">Start Shopping</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Cart Summary -->
+                    <div class="cart-summary" id="cartSummary">
+                        <h2 class="cart-summary-title">Order Summary</h2>
+                        
+                        <div class="cart-summary-row">
+                            <span class="cart-summary-label">Subtotal</span>
+                            <span class="cart-summary-value" id="subtotal">$948</span>
+                        </div>
+                        
+                        <div class="cart-summary-row">
+                            <span class="cart-summary-label">Shipping</span>
+                            <span class="cart-summary-value" id="shipping">Free</span>
+                        </div>
+                        
+                        <div class="cart-summary-row">
+                            <span class="cart-summary-label">Tax</span>
+                            <span class="cart-summary-value" id="tax">$76</span>
+                        </div>
+                        
+                        <div class="cart-summary-total">
+                            <span class="cart-summary-label">Total</span>
+                            <span class="cart-summary-value" id="total">$1,024</span>
+                        </div>
+                        
+                        <div class="cart-summary-shipping">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M1 3h15v13H1z"></path>
+                                <path d="M16 8h4l3 3v5h-7V8z"></path>
+                                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                            </svg>
+                            <span>Free shipping on orders over $150</span>
+                        </div>
+                        
+                        <div class="promo-code">
+                            <h4 class="promo-code-title">Promo Code</h4>
+                            <form class="promo-code-form" id="promoForm">
+                                <input type="text" class="promo-code-input" placeholder="Enter code" id="promoInput" aria-label="Promo code">
+                                <button type="submit" class="promo-code-btn">Apply</button>
+                            </form>
+                        </div>
+                        
+                        <a href="checkout.html" class="checkout-btn">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 12h14M12 5l7 7-7 7"></path>
+                            </svg>
+                            Proceed to Checkout
+                        </a>
+                        <a href="products.html" class="continue-shopping">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <line x1="19" y1="12" x2="5" y2="12"></line>
+                                <polyline points="12 19 5 12 12 5"></polyline>
+                            </svg>
+                            Continue Shopping
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo" aria-label="LUMA Home">LUM<span>A</span></a>
+                    <p>Curated modern home decor for the contemporary lifestyle. Transform your space with our thoughtfully designed collections.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html">All Products</a></li>
+                        <li><a href="products.html">Living Room</a></li>
+                        <li><a href="products.html">Bedroom</a></li>
+                        <li><a href="products.html">Dining</a></li>
+                        <li><a href="products.html">Lighting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUMA. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+    <script src="../js/cart.js"></script>
+</body>
+</html>
